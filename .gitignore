@@ -1,0 +1,3 @@
+*.tmp
+*.part
+__pycache__/
